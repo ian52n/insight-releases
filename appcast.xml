@@ -3,24 +3,22 @@
     <channel>
         <title>Insight</title>
         <item>
-            <title>0.5.0</title>
-            <pubDate>Mon, 16 Nov 2026 16:19:12 -0500</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <title>0.6.0</title>
+            <pubDate>Thu, 26 Nov 2026 17:27:19 -0500</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>Insight 0.5.0 beta</h2>
+            <description><![CDATA[<h2>Insight 0.6.0 beta</h2>
 <ul>
-<li>More reliable microphone startup, including when no audio is playing. Direct Core Audio capture and improved audio conversion preserve incoming speech.</li>
-<li>Clearer first-run permission, download and on-device transcription progress. Listening becomes available when setup is ready; failed setup offers recovery steps.</li>
-<li>Settings changes stay in draft until Save, with Save, Discard or Cancel when closing. Saved changes apply to the next listening session.</li>
-<li>Provider failures now appear in the insight feed. Rate limits back off automatically; persistent quota, connection or response failures pause API calls while transcription continues. Stop and Start to retry.</li>
-<li>Thinking options run from least to greatest effort, with completion budgets matched to the selected mode. Unfinished model replies are rejected rather than shown as advice or saved as notes.</li>
-<li>Includes Parakeet Ultra on-device transcription, optional experimental LocalVQE echo reduction, expanded provider/model choices and independent prompts for each model and role.</li>
-<li>Includes the Groq retired-model migration to GPT-OSS 20B and clearer model-unavailable errors.</li>
+<li>Remote speaker labels: Insight can now tell voices on the other side apart on-device, which helps it follow who said what. It's on by default (Settings → Distinguish remote speakers); first setup downloads a small extra model. Labels are approximate, so insights rely on what was said rather than on the labels.</li>
+<li>More accurate transcription at chunk boundaries: speech is now recognized in overlapping six-second windows, so words that straddle two chunks are less likely to be cut off or repeated.</li>
+<li>Improved built-in prompts: a stronger default for Gemini 3.5 Flash-Lite, and every model's prompts now account for remote speaker labels. Custom prompts are unchanged.</li>
+<li>GLM 5.3 Flash offers Low, High and Max thinking for insights and summaries independently. Both default to Low.</li>
+<li>OpenAI insights default to GPT-6.2 Sol; saved Sol selections, custom prompts and thinking settings move to it automatically.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/ian52n/insight-releases/releases/download/v0.5.0/Insight.dmg" length="5016554" type="application/octet-stream" sparkle:edSignature="dG+i2yA3mvmMZyemH4GO8zN4/jYKabRYc25RWs5VhyYHxltmP1jauE7Uu3uA2CLPX4Y18S7Ip8ocnbEg5cHHCw=="/>
+            <enclosure url="https://github.com/ian52n/insight-releases/releases/download/v0.6.0/Insight.dmg" length="5677788" type="application/octet-stream" sparkle:edSignature="ceCoivHgtTmCZApwVwyBwS/Ss7hSDXKE0Ardm57G7Olr/tSrd09WHMDyjKSioYsKuEvugXl5xr9mPr3nlQlFAg=="/>
         </item>
     </channel>
 </rss>
